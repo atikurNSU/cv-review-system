@@ -47,7 +47,7 @@ document.addEventListener('change', async e => { if (e.target.id != 'fi' || !e.t
 acts.clear = () => { S.cv = ''; done(); }; acts.sample = () => { S.cv = SAMPLE; S.job = JOB; done('Sample CV loaded'); };
 acts.keep = () => { S.old.unshift({ id: uid(), d: iso(), at: clock(), s: review(S.cv, S.job).score, t: S.cv }); S.old = S.old.slice(0, 12); done('Version saved'); }; acts.load = v => { S.cv = S.old.find(o => o.id == v).t; save(); go('rev'); toast('Version restored'); };
 start({
-  key: 'cv', name: 'CV Check', note: 'The review is rule-based and runs on your device; nothing is uploaded.',
+  key: 'cv', name: 'CV Check', note: 'The review is rule-based. Your CV stays on this computer.',
   seed: () => ({ cv: SAMPLE, job: JOB, old: [] }),
   tabs: {
     rev: ['Review', () => `<h1>Paste your CV, see what to fix</h1><div class="two"><div class="card stack"><label>Your CV<textarea id="cv" data-w="cv" rows="19" spellcheck="false">${esc(S.cv)}</textarea></label><div class="row"><button class="b s" data-a="keep">Save this version</button><button class="b s o" data-a="clear">Clear</button><button class="b s o" data-a="sample">Load sample</button></div><label>Or open a .txt file<input type="file" id="fi" accept=".txt,.md"></label><label>Job advert, to compare skills<textarea id="jb" data-w="job" rows="4">${esc(S.job)}</textarea></label></div><div class="stack" id="res" style="gap:16px">${result()}</div></div>`],

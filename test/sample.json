@@ -1,0 +1,13 @@
+{
+ "cv": "a@b.co\n+880 1555-000199\ngithub.com/x",
+ "job": "Junior software engineer. You will build REST APIs in Java and Spring, write SQL queries, use Git and Docker, and write unit tests in an agile team.",
+ "old": [
+  {
+   "id": "my22vj7ng29",
+   "d": "2026-12-24",
+   "at": "21:32",
+   "s": 60,
+   "t": "Nadia Rahman\nnadia.rahman@example.com | 01555-000199 | Dhaka\n\nSummary\nHardworking computer science student who was responsible for various projects.\n\nEducation\nBSc in Computer Science, 2022 - 2026, CGPA 3.6\n\nExperience\nTeaching Assistant, 2025\n- Helped with lab classes\n- Graded 120 assignments each semester\n\nProjects\nLibrary App\n- Built a Java and MySQL system that cut book search time by 40%\n- Worked on the login page\n\nSkills\nJava, MySQL, Git, HTML, teamwork"
+  }
+ ]
+}

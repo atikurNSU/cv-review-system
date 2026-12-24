@@ -1,0 +1,14 @@
+{
+  "name": "cv-review-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paste a CV and get a score, fixes and a job match.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
