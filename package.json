@@ -4,6 +4,7 @@
   "private": true,
   "description": "Paste a CV and get a score, fixes and a job match.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"

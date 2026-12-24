@@ -47,3 +47,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 The review follows fixed rules in `cv.js`. The CV is stored as plain text in the database file on your computer, and is not sent anywhere else.
+
+## License
+
+[MIT](LICENSE)
